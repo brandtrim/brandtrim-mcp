@@ -3,8 +3,14 @@
   "name": "io.github.brandtrim/brandtrim-mcp",
   "title": "BrandTrim",
   "description": "Brand rules for AI: tone, wording and claims for every AI text, plus checks against them.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://www.brandtrim.ai/en",
+  "icons": [
+    {
+      "src": "https://www.brandtrim.ai/assets/img/apple-touch-icon.png",
+      "mimeType": "image/png"
+    }
+  ],
   "repository": {
     "url": "https://github.com/brandtrim/brandtrim-mcp",
     "source": "github"
